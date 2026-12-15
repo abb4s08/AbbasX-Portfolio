@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" width="820" height="480" role="img" aria-labelledby="title desc">
+  <title id="title">Steel Plant Energy Forecasting</title>
+  <desc id="desc">An illustrated energy chart on a blue printout with a paper label showing a mean absolute error of 3.843 kilowatt-hours.</desc>
+  <defs>
+    <linearGradient id="desk" x1=".1" y1="0" x2=".88" y2=".9"><stop stop-color="#e5efff"/><stop offset="1" stop-color="#b4d5ff"/></linearGradient>
+    <linearGradient id="report" x2=".77" y2="1"><stop stop-color="#3d80f7"/><stop offset=".56" stop-color="#1e58d6"/><stop offset="1" stop-color="#0b349d"/></linearGradient>
+    <linearGradient id="tint" x2="0" y2="1"><stop stop-color="#a4f6ff" stop-opacity=".72"/><stop offset="1" stop-color="#61cfff" stop-opacity=".02"/></linearGradient>
+    <linearGradient id="tag" x2=".2" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#f5fbff"/></linearGradient>
+    <pattern id="dot" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".68" fill="#1749bd" opacity=".22"/></pattern>
+    <pattern id="grid" width="32" height="27" patternUnits="userSpaceOnUse"><path d="M32 0H0V27" stroke="#a9deff" stroke-width="1.4" opacity=".41" fill="none"/></pattern>
+    <pattern id="grain" width="2" height="3.3" patternUnits="userSpaceOnUse"><path d="M0 0H2" stroke="#e6f6ff" opacity=".06"/></pattern>
+    <filter id="shade" x="-35%" y="-35%" width="180%" height="190%"><feDropShadow flood-color="#113e82" dx="1.5" dy="14" stdDeviation="13" flood-opacity=".29"/><feDropShadow flood-color="#0c2874" dx="2" dy="2" stdDeviation="1.7" flood-opacity=".23"/></filter>
+    <filter id="small" x="-35%" y="-35%" width="180%" height="190%"><feDropShadow dx="2" dy="8" stdDeviation="6" flood-opacity=".28" flood-color="#101c64"/></filter>
+  </defs>
+  <rect width="820" height="480" fill="url(#desk)"/><rect width="820" height="480" fill="url(#dot)"/>
+  <g transform="rotate(7 415 240)" filter="url(#shade)">
+    <rect x="163" y="92" width="514" height="317" rx="14" fill="#d5e6f7" stroke="#e9f7ff" stroke-width="4"/>
+    <rect x="162" y="86" width="514" height="318" rx="14" fill="#fffefa"/>
+    <path d="M194 125H626M194 149H645M193 344H637M193 368H590" stroke="#aeccf1" stroke-width="3"/>
+  </g>
+  <g transform="rotate(-8 388 225)" font-family="Arial,sans-serif">
+    <g filter="url(#shade)">
+      <rect x="104" y="64" width="568" height="340" rx="17" fill="#102a89"/>
+      <rect x="104" y="60" width="568" height="340" rx="17" fill="url(#report)" stroke="#6097ff" stroke-width="1.4"/>
+      <rect x="104" y="60" width="568" height="340" rx="17" fill="url(#grain)"/>
+    </g>
+    <g transform="translate(142 100)">
+      <circle cx="23" cy="24" r="24" fill="#d4f2ff"/>
+      <path d="M26 5 10 27H21L18 42 37 19 25 19Z" fill="#154cc3"/>
+      <text x="62" y="39" font-size="47" font-weight="700" letter-spacing="-2.4" fill="white">Energy forecast</text>
+      <g fill="#c0d8ff"><circle cx="458" cy="9" r="3"/><circle cx="470" cy="9" r="3"/><circle cx="482" cy="9" r="3"/></g>
+    </g>
+    <path d="M144 173H631" stroke="#a2cbff" opacity=".64"/>
+    <g transform="translate(144 198)">
+      <rect width="485" height="157" fill="url(#grid)"/>
+      <path d="M0 114 21 102 49 112 68 59 89 66 102 94 125 83 141 116 153 109 177 62 195 74 214 34 232 31 251 75 273 69 291 107 309 91 332 90 351 47 377 67 398 38 421 47 451 18 484 27V157H0Z" fill="url(#tint)"/>
+      <g stroke="#c8fbff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M0 114 21 102 49 112 68 59 89 66 102 94 125 83 141 116 153 109 177 62 195 74 214 34 232 31 251 75 273 69 291 107 309 91 332 90 351 47 377 67 398 38 421 47 451 18 484 27"/>
+      </g>
+      <path d="M232 31V157" stroke="white" stroke-dasharray="4 5" stroke-width="2"/>
+      <circle cx="232" cy="31" r="16" fill="#c3fbff" opacity=".22"/><circle cx="232" cy="31" r="6.8" fill="#47c9ff" stroke="#fff" stroke-width="4"/>
+    </g>
+  </g>
+  <g transform="translate(503 273) rotate(8)" filter="url(#small)" font-family="Arial,sans-serif">
+    <rect width="236" height="128" rx="12" fill="url(#tag)" stroke="#fff" stroke-width="1.5"/>
+    <path d="M22 46H214" stroke="#cbdcf2" stroke-width="1.6"/>
+    <text x="22" y="32" font-size="14" letter-spacing="2.6" font-weight="700" fill="#315da7">HOLDOUT MAE</text>
+    <text x="19" y="101" font-weight="700" font-size="52" letter-spacing="-2.7" fill="#113477">3.843<tspan dx="8" font-size="25" letter-spacing="-.8">kWh</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title">
+<title id="title">Smart India Hackathon 2026 — Mohamed Abbas S, qualified for the internal round</title>
+<defs>
+  <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fffef9"/><stop offset="1" stop-color="#eeeade"/></linearGradient>
+  <linearGradient id="metal"><stop stop-color="#9a702b"/><stop offset=".45" stop-color="#eed396"/><stop offset="1" stop-color="#a87a32"/></linearGradient>
+  <path id="corner" d="M0 0H280L0 185Z" fill="#132b45"/>
+  <path id="line" d="M0 200 300 0" stroke="url(#metal)" stroke-width="8"/>
+</defs>
+<rect width="1200" height="780" fill="url(#paper)"/>
+<use href="#corner"/><use href="#line"/>
+<g transform="translate(1200 780) rotate(180)"><use href="#corner"/><use href="#line"/></g>
+<rect x="31" y="31" width="1138" height="718" stroke="url(#metal)" stroke-width="3" fill="none"/>
+<rect x="43" y="43" width="1114" height="694" stroke="#b1915c" fill="none"/>
+<g text-anchor="middle" fill="#142e4b" font-family="Arial,sans-serif">
+<text x="600" y="107" font-size="23" letter-spacing="6" font-weight="bold" fill="#86632c">QUALIFICATION SUMMARY</text>
+<text x="600" y="217" font-size="82" font-family="Georgia,serif" font-weight="bold" letter-spacing="-2">Smart India Hackathon</text>
+<path d="M360 266H526M674 266H840" stroke="url(#metal)" stroke-width="3"/>
+<text x="600" y="278" font-size="35" font-weight="bold" letter-spacing="4">2026</text>
+<text x="600" y="412" font-size="76" font-family="Georgia,serif" font-style="italic">Mohamed Abbas S</text>
+<text x="600" y="486" font-size="39" fill="#136257" font-weight="bold">Qualified for the internal round</text>
+<path d="M235 549H965" stroke="#b1915c" stroke-width="2"/>
+<text x="600" y="613" font-size="33" font-weight="bold">Team RunTime Terror!</text>
+<text x="600" y="668" font-size="28" fill="#485a6e">Smart Education   ·   Software   ·   SIH26043</text>
+</g></svg>
