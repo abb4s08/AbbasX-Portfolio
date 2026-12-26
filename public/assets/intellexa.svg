@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 155 400 128">
+  <title>Intellexa — Innovate.Impact.Inspire</title>
+  <g fill="none" stroke="#2564c7" stroke-width="3.3" stroke-linecap="round">
+    <path d="M63 195C61 146 112 149 189 204S348 324 397 166"/>
+    <path d="m392 166 6-5 2 8"/>
+  </g>
+  <path fill="#1763d5" d="M48 231v-53l40 37v-37h3v53Z"/>
+  <g fill="#fff" fill-rule="evenodd">
+    <path d="M33 178h10v53H33zM98 178h45v10h-17v44h-11v-44H98zM149 178h38v10h-27v12h23v9h-23v14h27v9h-38zM195 178h11v45h27v9h-38zM239 178h11v45h27v9h-38zM283 178h37v10h-26v12h23v9h-23v14h27v9h-38zM377 232l21-54h9l21 54h-11l-5-14h-19l-5 14ZM395 211h15l-7.5-22Z"/>
+    <path d="M251 242q1 6 8 8-7 2-8 8-2-6-8-8 6-2 8-8"/>
+  </g>
+  <g fill="none" stroke-width="4">
+    <ellipse cx="349" cy="206" rx="34" ry="7.5" transform="rotate(-49 349 206)" stroke="white" stroke-dasharray="12 3 21 4 18 3 10 3 22 4 9 4 14 3"/>
+    <ellipse cx="351" cy="206" rx="34" ry="7.5" transform="rotate(50 351 206)" stroke="#1763d5"/>
+  </g>
+  <g fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M57 254v21m7 0v-15m0 6c0-8 12-9 12 0v9m6 0v-15m0 6c0-8 12-9 12 0v9"/>
+    <circle cx="107" cy="267.5" r="7.2"/>
+    <path d="m118 260 6.5 15 6.5-15m5 3c3-5 12-4 12 2v10m0-9c-5 0-13-1-13 5 0 6 13 5 13-2m8-14v15q0 6 7 4m-11-14h10m17 12c-6 6-15 2-13-6s14-8 14 1h-14"/>
+    <path d="M194 254v21m7 0v-15m0 6c0-8 11-9 11 0v9m0-9c0-8 11-9 11 0v9m7-15v21"/>
+    <circle cx="237" cy="267.5" r="7.1"/>
+    <path d="M249 263c3-5 12-4 12 2v10m0-9c-5 0-13-1-13 5 0 6 13 5 13-2m19-6a7.3 7.3 0 1 0 0 9m7-17v15q0 6 7 4m-11-14h10"/>
+    <path d="M307 254v21m7 0v-15m0 6c0-8 12-9 12 0v9m17-12c-2-4-12-4-12 1 0 4 12 2 12 7 0 5-10 5-13 1m19-12v21"/>
+    <circle cx="356" cy="267.5" r="7.1"/>
+    <path d="M369 260v15m7 0v-15m0 7q1-7 8-7m16 12c-6 6-15 2-13-6s14-8 14 1h-14"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="186" cy="273.5" r="2"/><circle cx="299" cy="273.5" r="2"/><circle cx="369" cy="255" r="2"/>
+  </g>
+</svg>

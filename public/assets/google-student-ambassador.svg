@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3232 3103">
+  <title>Google Student Ambassador</title>
+  <defs>
+    <linearGradient id="top" gradientUnits="userSpaceOnUse" x1="1580" y1="250" x2="2500" y2="1120">
+      <stop stop-color="#4285f4"/>
+      <stop offset=".32" stop-color="#34a853"/>
+      <stop offset=".85" stop-color="#fbbc04"/>
+    </linearGradient>
+    <linearGradient id="right" gradientUnits="userSpaceOnUse" x1="1720" y1="1920" x2="2830" y2="1140">
+      <stop offset=".21" stop-color="#ea4335"/>
+      <stop offset="1" stop-color="#fbbc04"/>
+    </linearGradient>
+    <linearGradient id="left" gradientUnits="userSpaceOnUse" x1="300" y1="1070" x2="1760" y2="2215">
+      <stop stop-color="#5181ed"/>
+      <stop offset=".54" stop-color="#9b70c1"/>
+      <stop offset="1" stop-color="#dd4745"/>
+    </linearGradient>
+  </defs>
+  <path fill="#4285f4" d="M261 1827a180 180 0 0 1 360 0v482q0 5 10 9l974 421q11 4 22 0l973-421q9-4 9-9v-482a180 180 0 0 1 360 0v563q0 143-132 200L1691 3087q-75 32-150 0L393 2590q-132-57-132-200Z"/>
+  <path fill="#4285f4" d="M0 1142q0-133 139-176C825 757 1147 599 1464 81Q1515 0 1616 0v490C1367 798 1138 976 733 1142L285 1292Z"/>
+  <path fill="url(#top)" d="M1616 0q100 0 152 81c317 518 639 676 1325 885q139 43 139 176l-285 150-448-150C2094 976 1865 798 1615 490Z"/>
+  <path fill="url(#left)" d="M0 1142q0 133 139 176c686 209 1008 367 1325 882q53 81 152 81v-483C1367 1484 1138 1308 733 1142Z"/>
+  <path fill="url(#right)" d="M3232 1142q0 133-139 176c-686 209-1008 367-1325 882q-53 81-153 81v-483c250-314 479-490 884-656Z"/>
+</svg>

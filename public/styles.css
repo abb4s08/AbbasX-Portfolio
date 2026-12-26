@@ -470,10 +470,11 @@ dialog::backdrop{background:#040409bc}
 .timeline{position:absolute;top:0;bottom:0;left:-1px;width:1px;background:linear-gradient(#a279ff,#c6aaff,transparent);transform-origin:top}
 .roles article:before{content:"";position:absolute;top:.6rem;left:calc(-1 * clamp(1.6rem,3.2vw,3.1rem) - 6px);width:11px;height:11px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 6px #211935,0 0 24px #a47aea77}
 .roles article+article:before{top:2.7rem}
-.roles .org{font-weight:520}
-.roles .switch-org{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem 1rem;margin:.8rem 0 1rem}
-.switch-org span:first-child{display:inline-flex;align-items:center;gap:.35rem}
-.switch-org img{filter:brightness(0) invert(1)}
+.roles .org,.switch-org span:first-child{display:flex;align-items:center;gap:.6rem}
+.roles .org{font-weight:520;line-height:1.35;margin:.75rem 0 .9rem}
+.roles .org img{flex:none}
+.roles .switch-org{flex-wrap:wrap;gap:.4rem 1rem}
+.switch-org img{margin-inline:-.4rem}
 .switch-org span+span{font-size:.92rem;color:var(--muted);font-weight:440}
 .intern-projects{margin-top:1.45rem;border-bottom:1px solid var(--line);--indent:2.3rem}
 .intern-projects details{border-top:1px solid var(--line)}
