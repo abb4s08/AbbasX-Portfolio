@@ -225,6 +225,7 @@ declare const ScrollTrigger: any;
   }
   addEventListener('scroll',track,{passive:true});addEventListener('resize',track);track();
   function refresh(){requestAnimationFrame(()=>{track();if(hasGSAP)ScrollTrigger.refresh()})}
+  all('.intern-projects details').forEach(project=>project.addEventListener('toggle',refresh));
   const icons=['python','neural-network','react','postgresql'];
   const icon=one<HTMLImageElement>('#tool-icon');
   const rows=all('.skill-list dl>div');

@@ -288,6 +288,7 @@
     track();
     function refresh() { requestAnimationFrame(() => { track(); if (hasGSAP)
         ScrollTrigger.refresh(); }); }
+    all('.intern-projects details').forEach(project => project.addEventListener('toggle', refresh));
     const icons = ['python', 'neural-network', 'react', 'postgresql'];
     const icon = one('#tool-icon');
     const rows = all('.skill-list dl>div');

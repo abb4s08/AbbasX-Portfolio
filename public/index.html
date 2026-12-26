@@ -14,7 +14,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/knight-tab.svg?v=12">
   <link rel="preload" href="assets/fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="frames/frame_035.webp" as="image">
-  <link rel="stylesheet" href="styles.css?v=mail1">
+  <link rel="stylesheet" href="styles.css?v=internship1">
   <script defer src="assets/vendor/gsap.min.js"></script>
   <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
   <script defer src="portfolio.js?v=mail1"></script>
@@ -22,7 +22,7 @@
     {"@context":"https://schema.org","@type":"Person","name":"Mohamed Abbas S","alternateName":["Mohamed Abbas","AbbasX"],"url":"https://abbasx-portfolio.vercel.app/","jobTitle":"Full Stack Developer Intern","worksFor":{"@type":"Organization","name":"SWITCH Mobility"},"affiliation":{"@type":"CollegeOrUniversity","name":"Rajalakshmi Engineering College"},"sameAs":["https://www.linkedin.com/in/mohamedabbas08/","https://github.com/abb4s08"]}
   </script>
   <script defer src="events.js?v=work26"></script>
-  <script defer src="motion.js?v=knight19"></script>
+  <script defer src="motion.js?v=internship1"></script>
   <script defer src="flame.js?v=15"></script>
   <link rel="stylesheet" href="playground.css?v=matcher2">
   <script defer src="playground.js?v=matcher2"></script>
@@ -362,9 +362,39 @@
         <h2 id="experience-title">Experience <span>&amp; leadership<em>.</em></span></h2>
         <div class="roles"><span class="timeline" aria-hidden="true"></span>
           <article>
-            <div class="role-heading"><h3>Full Stack Developer Intern</h3><time datetime="2026-12">Dec 2026 – Present</time></div>
-            <p class="org">SWITCH Mobility</p>
-            <p>I build user interfaces and write backend code in Python during my on-site internship.</p>
+            <div class="role-heading"><h3>Full Stack Developer Intern</h3><time datetime="2026-12">Dec 2026</time></div>
+            <p class="org switch-org"><span><img src="assets/switch-mobility.svg" alt="SWITCH" width="90" height="17"> Mobility</span><span>1 month · On-site · Team of 3</span></p>
+            <p>I built SWITCH Safety, SWITCH Visit and the frontend for SWITCH Gate. I also helped our team simulate oil dispensing and coolant mixing.</p>
+            <div class="intern-projects">
+              <details open>
+                <summary><span aria-hidden="true">01</span>SWITCH Safety</summary>
+                <div>
+                  <p>Employees can report hazards from their phones. I linked each report to its photos with a shared ID so the safety team can review both offline in Excel. All 50 automated tests passed.</p>
+                  <ul class="tags" aria-label="Technologies"><li>FastAPI</li><li>Next.js</li><li>PostgreSQL</li></ul>
+                </div>
+              </details>
+              <details>
+                <summary><span aria-hidden="true">02</span>SWITCH Vendor System</summary>
+                <div>
+                  <p>I built SWITCH Visit to handle requests, approvals and QR passes. In the SWITCH Gate frontend, I separated scanning a pass from confirming entry so the visit timer starts only when security lets the visitor in.</p>
+                  <ul class="tags" aria-label="Technologies"><li>Python</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li></ul>
+                </div>
+              </details>
+              <details>
+                <summary><span aria-hidden="true">03</span>Oil Dispensing Simulation</summary>
+                <div>
+                  <p>I helped create a 2D display that follows oil from storage through weighing and delivery. In our offline demo, seven 28-litre doses leave just 4 litres in a 200-litre tank. The display shows that small remainder before the tank empties.</p>
+                  <ul class="tags" aria-label="Simulation features"><li>2D animation</li><li>Operator interface</li></ul>
+                </div>
+              </details>
+              <details>
+                <summary><span aria-hidden="true">04</span>3D Coolant Simulation</summary>
+                <div>
+                  <p>I helped model how operators mix coolant and route a batch to a machine or a vehicle. We tested both routes in a virtual factory, including what happens when the supply runs out or the receiving tank fills up.</p>
+                  <ul class="tags" aria-label="Simulation features"><li>3D simulation</li><li>Flow control</li></ul>
+                </div>
+              </details>
+            </div>
           </article>
           <article>
             <div class="role-heading"><h3>AI Co-Lead</h3><time datetime="2026-05">May 2026 – Present</time></div>

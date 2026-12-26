@@ -471,6 +471,33 @@ dialog::backdrop{background:#040409bc}
 .roles article:before{content:"";position:absolute;top:.6rem;left:calc(-1 * clamp(1.6rem,3.2vw,3.1rem) - 6px);width:11px;height:11px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 6px #211935,0 0 24px #a47aea77}
 .roles article+article:before{top:2.7rem}
 .roles .org{font-weight:520}
+.roles .switch-org{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem 1rem;margin:.8rem 0 1rem}
+.switch-org span:first-child{display:inline-flex;align-items:center;gap:.35rem}
+.switch-org img{filter:brightness(0) invert(1)}
+.switch-org span+span{font-size:.92rem;color:var(--muted);font-weight:440}
+.intern-projects{margin-top:1.45rem;border-bottom:1px solid var(--line);--indent:2.3rem}
+.intern-projects details{border-top:1px solid var(--line)}
+.intern-projects summary{display:grid;grid-template-columns:var(--indent) 1fr 1.7rem;align-items:center;position:relative;padding:1rem 0;cursor:pointer;list-style:none;font:650 1.08rem/1.4 Manrope,sans-serif;letter-spacing:-.03em}
+.intern-projects summary::-webkit-details-marker{display:none}
+.intern-projects summary:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.intern-projects summary span{font:500 .8rem var(--mono);letter-spacing:0;color:var(--muted)}
+.intern-projects summary::before,.intern-projects summary::after{content:"";position:absolute;right:.3rem;width:1rem;height:2px;background:currentColor;transition:transform .2s}
+.intern-projects summary::after{transform:rotate(90deg)}
+.intern-projects details[open] summary::after{transform:none}
+.intern-projects summary:hover,.intern-projects details[open] summary{color:var(--blue)}
+.intern-projects details[open] summary{background:linear-gradient(90deg,transparent,#78d8ff0c,#b48afe10,transparent)}
+.intern-projects details[open] summary span{color:#c6aaff}
+.intern-projects details>div{padding:0 0 1.25rem var(--indent)}
+.intern-projects details p{font-size:1rem;line-height:1.57;margin:0 0 .9rem}
+@media(prefers-reduced-motion:no-preference){
+ .intern-projects details[open]>div{animation:intern-reveal .22s ease-out}
+ @keyframes intern-reveal{from{opacity:0;transform:translateY(-4px)}}
+}
+@media(max-width:600px){
+ .intern-projects{--indent:1.8rem}
+ .intern-projects summary{font-size:1rem}
+ .intern-projects details>div{padding-left:0}
+}
 #experience h2{align-self:start}
 .academic{margin-top:3rem}
 .academic .education{margin:0}
